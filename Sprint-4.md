@@ -3,5 +3,5 @@ Period: 08/27/2018 - 08/31/2018
 |#    |User story                             |Assignment         |Estimating     |Spent time   |
 |:--- |:---                                   |:---:              |:---:          |:---:        |
 |1    |[User can see all activities](https://github.com/softwareplanet/leadboard/issues/93) | [SamardakOleg](https://github.com/SamardakOleh) |10 | |
-|2    |[Separate organization and contact](https://github.com/softwareplanet/leadboard/issues/117) | [ValentynTulub](https://github.com/valentyntu) |4.5 |5.5 |
+|2    |[Separate organization and contact](https://github.com/softwareplanet/leadboard/issues/117) | [ValentynTulub](https://github.com/valentyntu) |4.5 |6.5 |
 |3    |[User can see filter panel for lead information on edit page](https://github.com/softwareplanet/leadboard/issues/75) | [vladislavkoz](https://github.com/vladislavkoz) |4.5 |5 |
