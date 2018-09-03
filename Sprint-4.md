@@ -11,3 +11,4 @@ Period: 08/27/2018 - 08/31/2018
 |7    |[User can delete note for lead](https://github.com/softwareplanet/leadboard/issues/32) | [SamardakOleh](https://github.com/SamardakOleh) |5 |1.5 |
 |8    |[User can set lead as won or lost](https://github.com/softwareplanet/leadboard/issues/18) | [SamardakOleh](https://github.com/SamardakOleh) |8 |1.5 |
 |9    |[User can see label with status indicator if lead is won or lost ](https://github.com/softwareplanet/leadboard/issues/90) | [SamardakOleh](https://github.com/SamardakOleh) |4 |1 |
+|9    |[User can set activity as done on lead page ](https://github.com/softwareplanet/leadboard/issues/112) | [vladislavkoz](https://github.com/vladislavkoz) |5 |3 |
