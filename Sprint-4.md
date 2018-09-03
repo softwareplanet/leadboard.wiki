@@ -10,4 +10,4 @@ Period: 08/27/2018 - 08/31/2018
 |6    |[User can edit note for lead](https://github.com/softwareplanet/leadboard/issues/31) | [SamardakOleh](https://github.com/SamardakOleh) |7 |10 |
 |7    |[User can delete note for lead](https://github.com/softwareplanet/leadboard/issues/32) | [SamardakOleh](https://github.com/SamardakOleh) |5 |1.5 |
 |8    |[User can set lead as won or lost](https://github.com/softwareplanet/leadboard/issues/18) | [SamardakOleh](https://github.com/SamardakOleh) |8 |1.5 |
-|9    |[User can see won or lost field in details if lead status (won or lost) ](https://github.com/softwareplanet/leadboard/issues/95) | [SamardakOleh](https://github.com/SamardakOleh) |1 |1 |
+|9    |[User can see label with status indicator if lead is won or lost ](https://github.com/softwareplanet/leadboard/issues/90) | [SamardakOleh](https://github.com/SamardakOleh) |4 |1 |
