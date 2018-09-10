@@ -1,1 +1,0 @@
-|1    |[User can get notification about activity on email](https://github.com/softwareplanet/leadboard/issues/30) | [DenysKom](https://github.com/denyskom), [YaroslavMokhurenko](https://github.com/yaroslavmo) |24|D(18)Y|
