@@ -1,6 +1,6 @@
 Period: 09/03/2018 - 09/07/2018
 
-|#    |User story                             |Assignment         |Estimating     |Spent time   |
+|#    |User story                             |Assignment         |Estimating (h)     |Spent time (h)   |
 |:--- |:---                                   |:---:              |:---:          |:---:        |
 |1    |[User can get notification about activity on email](https://github.com/softwareplanet/leadboard/issues/30) | [DenysKom](https://github.com/denyskom), [YaroslavMokhurenko](https://github.com/yaroslavmo) |24|D(18)Y|
 |2    |[Missing client validation for name of contact and organization](https://github.com/softwareplanet/leadboard/issues/136) | [ValentynTulub](https://github.com/valentyntu) |-|8|
