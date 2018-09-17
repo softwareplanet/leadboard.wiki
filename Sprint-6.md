@@ -6,3 +6,4 @@ Period: 09/10/2018 - 09/14/2018
 |2    |[User can add, edit custom fields of organization and contact on lead edit page](https://github.com/softwareplanet/leadboard/issues/106) | [yaroslavmo](https://github.com/yaroslavmo) |19|Y(21)|
 |3    |[User can delete custom fields](https://github.com/softwareplanet/leadboard/issues/205) | [vladislavkoz](https://github.com/vladislavkoz)|9|(3)|
 |4    |[Autohrized user can see dropdown on the navbar](https://github.com/softwareplanet/leadboard/issues/197) | [yaroslavmo](https://github.com/yaroslavmo) [vladislavkoz](https://github.com/vladislavkoz) |5|Y(12)V()|
+|4    |[User can see organization and contact custom fields on lead edit page](https://github.com/softwareplanet/leadboard/issues/200) | [Valentyn Tulub](https://github.com/valentyntu), [vladislavkoz](https://github.com/vladislavkoz) |25|Valentyn(24) Vlad()|
