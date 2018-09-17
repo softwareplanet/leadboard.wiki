@@ -8,3 +8,4 @@ Period: 09/03/2018 - 09/07/2018
 |4    |[Generify populates for lead routes](https://github.com/softwareplanet/leadboard/issues/161) | [ValentynTulub](https://github.com/valentyntu) |2|2.5|
 |5    |[User can delete activity](https://github.com/softwareplanet/leadboard/issues/161) | [ValentynTulub](https://github.com/valentyntu) |11|4|
 |6    |[User can see notification on lead card](https://github.com/softwareplanet/leadboard/issues/20) | [NazarPo](https://github.com/NazarPo), [VladyslavTy](https://github.com/VladyslavTy) |12|20|
+|7    |[User can see all people on people page](https://github.com/softwareplanet/leadboard/issues/103) | [vladislavkoz](https://github.com/vladislavkoz)|12|14|
