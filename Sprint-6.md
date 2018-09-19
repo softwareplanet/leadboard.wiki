@@ -8,3 +8,4 @@ Period: 09/10/2018 - 09/14/2018
 |4    |[Autohrized user can see dropdown on the navbar](https://github.com/softwareplanet/leadboard/issues/197) | [yaroslavmo](https://github.com/yaroslavmo) [vladislavkoz](https://github.com/vladislavkoz) |5|Y(12)V()|
 |5    |[User can see organization and contact custom fields on lead edit page](https://github.com/softwareplanet/leadboard/issues/200) | [Valentyn Tulub](https://github.com/valentyntu), [vladislavkoz](https://github.com/vladislavkoz) |25|Valentyn(24) Vlad()|
 |6    |[User can see settings page with "Customize fields" menu item and page](https://github.com/softwareplanet/leadboard/issues/201) | [Valentyn Tulub](https://github.com/valentyntu) |14| 7, not finished |
+|6    |[User can see all organisations](https://github.com/softwareplanet/leadboard/issues/98) | [vladislavkoz](https://github.com/vladislavkoz) |14| 18, not finished|
